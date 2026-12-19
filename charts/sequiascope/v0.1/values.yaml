@@ -69,10 +69,10 @@ networkPolicy:
 
 ingress:
   enabled: true
-  className: nginx
+  className: nginx-traefik
   annotations:
     kubernetes.io/tls-acme: "true"
-    cert-manager.io/cluster-issuer: "letsencrypt-prod"
+    cert-manager.io/cluster-issuer: "letsencrypt-gateway"
   host:
   tls:
     enabled: true
